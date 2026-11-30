@@ -13,6 +13,7 @@ node = "26"
 "npm:mcp-remote" = "0.1.38"
 "npm:typescript" = "latest"
 "npm:typescript-language-server" = "latest"
+poppler = "latest"
 rust = "1.99.0"
 
 [env]
