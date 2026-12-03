@@ -17,4 +17,5 @@ uv = "latest"
 fnox = "latest"  # secrets loader; global so fish shell integration works in any repo, fnox.toml per repo
 "npm:pyright" = "latest"  # provides pyright-langserver for the pyright-lsp Claude Code plugin
 "github:stephenleo/cship" = "latest"  # Claude Code statusline; no registry entry, github backend fetches the release binary
+"github:strands-agents/box" = { version = "latest", asset_pattern = "box-cli-*-aarch64-apple-darwin.tar.gz" }  # agent sandbox; no registry entry, releases ship box-* and box-cli-* so pin the CLI bundle
 "npm:ccusage" = "latest"  # Claude Code usage/cost reporting; npm-only, ships no release binaries
