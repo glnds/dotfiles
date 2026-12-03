@@ -8,6 +8,10 @@ set -x AWS_CA_BUNDLE ~/.config/certs/ca-bundle.pem
 set -x REQUESTS_CA_BUNDLE ~/.config/certs/ca-bundle.pem
 set -x JSII_SILENCE_WARNING_UNTESTED_NODE_VERSION true
 
+# gcloud credentials live outside ~/.config, which is this repo: Strands Box refuses a project
+# folder that contains a credential store (~/.config/gcloud), and they don't belong in the repo tree.
+set -x CLOUDSDK_CONFIG ~/.local/share/gcloud
+
 # Language Default
 set -x LANG en_US.UTF-8
 set -x LC_ALL en_US.UTF-8
