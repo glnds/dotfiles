@@ -1,0 +1,2 @@
+[secrets]
+CLAUDE_CODE_OAUTH_TOKEN= { provider = "keychain", value = "CLAUDE_CODE_OAUTH_TOKEN" }
