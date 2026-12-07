@@ -19,3 +19,4 @@ fnox = "latest"  # secrets loader; global so fish shell integration works in any
 "github:stephenleo/cship" = "latest"  # Claude Code statusline; no registry entry, github backend fetches the release binary
 "github:strands-agents/box" = { version = "latest", asset_pattern = "box-cli-*-aarch64-apple-darwin.tar.gz" }  # agent sandbox; no registry entry, releases ship box-* and box-cli-* so pin the CLI bundle
 "npm:ccusage" = "latest"  # Claude Code usage/cost reporting; npm-only, ships no release binaries
+herdr = "latest"  # coding-agent runtime/multiplexer; registry entry (aqua), prebuilt macos-aarch64 binary
