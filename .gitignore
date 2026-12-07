@@ -40,3 +40,6 @@ docs/
 .config/certs/
 # never commit PEM material (hk no-pem step enforces this too)
 *.pem
+# herdr runtime state (logs, sockets, sessions); only config.toml is tracked
+.config/herdr/*
+!.config/herdr/config.toml

@@ -38,6 +38,7 @@ line a one-line reason.
   git/         # git config
   gh/          # GitHub CLI config
   yazi/        # file manager config (bookmarks)
+  herdr/       # agent workspace manager config (config.toml only; rest is runtime state)
 ```
 
 ## Fish Config

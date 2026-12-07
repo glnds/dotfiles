@@ -299,6 +299,9 @@ Defined in `.config/mise/conf.d/99-tasks.toml`, the task chains:
 - **[btop](https://github.com/aristocratos/btop)** — system monitor
   with CPU, memory, disk, network, and GPU stats
 - **[yazi](https://yazi-rs.github.io/)** — fast terminal file manager
+- **[herdr](https://github.com/herdrdev/herdr)** — terminal workspace manager
+  for coding agents; config in `.config/herdr/config.toml`, runtime state
+  (logs, sockets, sessions) is gitignored
 - **[glow](https://github.com/charmbracelet/glow)** — terminal Markdown
   renderer
 - **[tree](https://oldmanprogrammer.net/source.php?dir=projects/tree)**
